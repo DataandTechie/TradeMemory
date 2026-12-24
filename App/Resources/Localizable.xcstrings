@@ -1,0 +1,4086 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "A quick field report helps the next technician.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Un breve informe de campo ayuda al próximo técnico."
+          }
+        }
+      }
+    },
+    "A readable file with your profile, cards, reports, comments, equipment and playbook runs. Photos and recordings are not in this version of the file.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Un archivo legible con tu perfil, tarjetas, informes, comentarios, equipos y guías realizadas. Esta versión del archivo no incluye fotos ni grabaciones."
+          }
+        }
+      }
+    },
+    "Add a failed attempt": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agregar un intento fallido"
+          }
+        }
+      }
+    },
+    "Add a short note so the next technician knows why.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agrega una nota breve para que el próximo técnico sepa por qué."
+          }
+        }
+      }
+    },
+    "Add a solution, or record what failed.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agrega una solución o registra lo que falló."
+          }
+        }
+      }
+    },
+    "Add a title.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agrega un título."
+          }
+        }
+      }
+    },
+    "Add a warning": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agregar una advertencia"
+          }
+        }
+      }
+    },
+    "Add equipment": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agregar equipo"
+          }
+        }
+      }
+    },
+    "Add the equipment brand and category.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agrega la marca y la categoría del equipo."
+          }
+        }
+      }
+    },
+    "Add the missing safety warning.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agrega la advertencia de seguridad que falta."
+          }
+        }
+      }
+    },
+    "Add to history": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agregar al historial"
+          }
+        }
+      }
+    },
+    "Add what you know": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agrega lo que sabes"
+          }
+        }
+      }
+    },
+    "Admin": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Administrador"
+          }
+        }
+      }
+    },
+    "Agree and start": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aceptar y empezar"
+          }
+        }
+      }
+    },
+    "Agricultural equipment": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Equipos agrícolas"
+          }
+        }
+      }
+    },
+    "Allow microphone access in Settings to record voice notes.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Permite el acceso al micrófono en Ajustes para grabar notas de voz."
+          }
+        }
+      }
+    },
+    "Always free": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Siempre gratis"
+          }
+        }
+      }
+    },
+    "Any brand": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Cualquier marca"
+          }
+        }
+      }
+    },
+    "Any evidence": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Cualquier evidencia"
+          }
+        }
+      }
+    },
+    "Appliance repair": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reparación de electrodomésticos"
+          }
+        }
+      }
+    },
+    "Apprentice": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aprendiz"
+          }
+        }
+      }
+    },
+    "Ask": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Preguntar"
+          }
+        }
+      }
+    },
+    "Ask a question": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hacer una pregunta"
+          }
+        }
+      }
+    },
+    "Author": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Autor"
+          }
+        }
+      }
+    },
+    "Automotive": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Automotriz"
+          }
+        }
+      }
+    },
+    "Avoid": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Evitar"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Atrás"
+          }
+        }
+      }
+    },
+    "Badges are on hold while a safety report is reviewed.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Las insignias están en pausa mientras se revisa un informe de seguridad."
+          }
+        }
+      }
+    },
+    "Badges count real results. Followers and views are never used.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Las insignias cuentan resultados reales. Nunca se usan seguidores ni vistas."
+          }
+        }
+      }
+    },
+    "Barcode, use as serial": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Código de barras, usar como serie"
+          }
+        }
+      }
+    },
+    "Block": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bloquear"
+          }
+        }
+      }
+    },
+    "Block author": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bloquear al autor"
+          }
+        }
+      }
+    },
+    "Block this author?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Bloquear a este autor?"
+          }
+        }
+      }
+    },
+    "Both": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ambos"
+          }
+        }
+      }
+    },
+    "Brand": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Marca"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Capture": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Capturar"
+          }
+        }
+      }
+    },
+    "Cards": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tarjetas"
+          }
+        }
+      }
+    },
+    "Cards you write appear here.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Las tarjetas que escribas aparecen aquí."
+          }
+        }
+      }
+    },
+    "Category": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Categoría"
+          }
+        }
+      }
+    },
+    "Category, such as Dryer": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Categoría, como Secadora"
+          }
+        }
+      }
+    },
+    "Changes that have not been sent will be lost: %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Se perderán los cambios que no se han enviado: %lld"
+          }
+        }
+      }
+    },
+    "Check": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Revisar"
+          }
+        }
+      }
+    },
+    "Check 0 and O, 1 and I, 5 and S, 8 and B against the label.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Compara 0 y O, 1 e I, 5 y S, 8 y B con la placa."
+          }
+        }
+      }
+    },
+    "Check the manufacturer's documentation. Electrical, gas and refrigerant work needs a qualified person.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Consulta la documentación del fabricante. El trabajo con electricidad, gas y refrigerante requiere una persona calificada."
+          }
+        }
+      }
+    },
+    "Checkpoint: stop and check your work.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Punto de control: detente y revisa tu trabajo."
+          }
+        }
+      }
+    },
+    "Chemical": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Productos químicos"
+          }
+        }
+      }
+    },
+    "Choose a photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Elegir una foto"
+          }
+        }
+      }
+    },
+    "Choose a version": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Elige una versión"
+          }
+        }
+      }
+    },
+    "Choose a version of your edit": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Elige una versión de tu cambio"
+          }
+        }
+      }
+    },
+    "Code": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Código"
+          }
+        }
+      }
+    },
+    "Comment": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Comentario"
+          }
+        }
+      }
+    },
+    "Comments and corrections": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Comentarios y correcciones"
+          }
+        }
+      }
+    },
+    "Community content can be wrong. It is not official, manufacturer-approved or a substitute for licensed judgment.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "El contenido de la comunidad puede estar equivocado. No es oficial, ni está aprobado por el fabricante, ni sustituye el criterio profesional con licencia."
+          }
+        }
+      }
+    },
+    "Community content is not official or manufacturer-approved. It does not replace licensed professional judgment.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "El contenido de la comunidad no es oficial ni está aprobado por el fabricante. No sustituye el criterio de un profesional con licencia."
+          }
+        }
+      }
+    },
+    "Community opinion, not confirmed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Opinión de la comunidad, sin confirmar"
+          }
+        }
+      }
+    },
+    "Completed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Completada"
+          }
+        }
+      }
+    },
+    "Completion notes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Notas finales"
+          }
+        }
+      }
+    },
+    "Confirm every safety check first.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Primero confirma todas las verificaciones de seguridad."
+          }
+        }
+      }
+    },
+    "Confirmed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Confirmado"
+          }
+        }
+      }
+    },
+    "Confirmed by one technician": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Confirmado por un técnico"
+          }
+        }
+      }
+    },
+    "Confirmed in the field": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Confirmado en el campo"
+          }
+        }
+      }
+    },
+    "Confirmed recently": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Confirmado hace poco"
+          }
+        }
+      }
+    },
+    "Construction": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Construcción"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Continuar"
+          }
+        }
+      }
+    },
+    "Copied without permission": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copiado sin permiso"
+          }
+        }
+      }
+    },
+    "Correction": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Corrección"
+          }
+        }
+      }
+    },
+    "Corrections": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Correcciones"
+          }
+        }
+      }
+    },
+    "Corrections accepted on other people's cards: %lld of %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Correcciones aceptadas en tarjetas de otras personas: %lld de %lld"
+          }
+        }
+      }
+    },
+    "Country or region": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "País o región"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Eliminar"
+          }
+        }
+      }
+    },
+    "Delete equipment": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Eliminar equipo"
+          }
+        }
+      }
+    },
+    "Delete my account": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Eliminar mi cuenta"
+          }
+        }
+      }
+    },
+    "Delete this equipment and its history?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Eliminar este equipo y su historial?"
+          }
+        }
+      }
+    },
+    "Delete your account?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Eliminar tu cuenta?"
+          }
+        }
+      }
+    },
+    "Describe the problem.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Describe el problema."
+          }
+        }
+      }
+    },
+    "Describe this photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Describe esta foto"
+          }
+        }
+      }
+    },
+    "Describe your change": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Describe tu cambio"
+          }
+        }
+      }
+    },
+    "Details": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Detalles"
+          }
+        }
+      }
+    },
+    "Development build: no email is sent. The code is 000000.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Versión de desarrollo: no se envía ningún correo. El código es 000000."
+          }
+        }
+      }
+    },
+    "Diagnose": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Diagnóstico"
+          }
+        }
+      }
+    },
+    "Diagnostic steps": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pasos de diagnóstico"
+          }
+        }
+      }
+    },
+    "Did not work": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No funcionó"
+          }
+        }
+      }
+    },
+    "Different technicians who confirmed these fixes: %lld of %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Técnicos distintos que confirmaron estas soluciones: %lld de %lld"
+          }
+        }
+      }
+    },
+    "Dishwasher": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lavavajillas"
+          }
+        }
+      }
+    },
+    "Documents": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Documentos"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Listo"
+          }
+        }
+      }
+    },
+    "Draft": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Borrador"
+          }
+        }
+      }
+    },
+    "Dryer": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Secadora"
+          }
+        }
+      }
+    },
+    "Edit": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Editar"
+          }
+        }
+      }
+    },
+    "Edit card": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Editar tarjeta"
+          }
+        }
+      }
+    },
+    "Electrical": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Electricidad"
+          }
+        }
+      }
+    },
+    "Email address": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Correo electrónico"
+          }
+        }
+      }
+    },
+    "English": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inglés"
+          }
+        }
+      }
+    },
+    "Enter a full email address.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Escribe una dirección de correo completa."
+          }
+        }
+      }
+    },
+    "Enter the code we sent you": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Escribe el código que te enviamos"
+          }
+        }
+      }
+    },
+    "Equipment": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Equipo"
+          }
+        }
+      }
+    },
+    "Equipment and playbook progress are stored only on this phone and will be removed.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Los equipos y el avance de las guías solo están en este teléfono y se eliminarán."
+          }
+        }
+      }
+    },
+    "Error code": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Código de error"
+          }
+        }
+      }
+    },
+    "Error code, model or symptom": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Código de error, modelo o síntoma"
+          }
+        }
+      }
+    },
+    "Error codes and model numbers must match exactly. Check the label, or ask the community from Home.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Los códigos de error y números de modelo deben coincidir exactamente. Revisa la placa o pregunta a la comunidad desde Inicio."
+          }
+        }
+      }
+    },
+    "Estimated minutes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Minutos estimados"
+          }
+        }
+      }
+    },
+    "Estimated time": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tiempo estimado"
+          }
+        }
+      }
+    },
+    "Everyone in your trade can read this. Leave out customer details.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Todos en tu oficio pueden leer esto. No incluyas datos de clientes."
+          }
+        }
+      }
+    },
+    "Evidence": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Evidencia"
+          }
+        }
+      }
+    },
+    "Expert": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Experto"
+          }
+        }
+      }
+    },
+    "Expert review": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Revisión de experto"
+          }
+        }
+      }
+    },
+    "Expert reviewed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Revisado por experto"
+          }
+        }
+      }
+    },
+    "Expert reviewed only": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Solo revisado por experto"
+          }
+        }
+      }
+    },
+    "Failed attempt": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Intento fallido"
+          }
+        }
+      }
+    },
+    "Failed attempts": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Intentos fallidos"
+          }
+        }
+      }
+    },
+    "Failed attempts documented on confirmed cards: %lld of %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Intentos fallidos documentados en tarjetas confirmadas: %lld de %lld"
+          }
+        }
+      }
+    },
+    "Failure teacher": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Enseña con los fallos"
+          }
+        }
+      }
+    },
+    "Field proven": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Probado en el campo"
+          }
+        }
+      }
+    },
+    "Field report": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Informe de campo"
+          }
+        }
+      }
+    },
+    "Field reports": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Informes de campo"
+          }
+        }
+      }
+    },
+    "Fill in what you know. Leave the rest empty.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Completa lo que sepas. Deja vacío el resto."
+          }
+        }
+      }
+    },
+    "Filter": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Filtrar"
+          }
+        }
+      }
+    },
+    "Finish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Terminar"
+          }
+        }
+      }
+    },
+    "Finish every step first.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Primero termina todos los pasos."
+          }
+        }
+      }
+    },
+    "Finish the earlier steps first.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Primero termina los pasos anteriores."
+          }
+        }
+      }
+    },
+    "Finished": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Terminadas"
+          }
+        }
+      }
+    },
+    "Fix": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Solución"
+          }
+        }
+      }
+    },
+    "Follow author": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Seguir al autor"
+          }
+        }
+      }
+    },
+    "Follow brand": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Seguir la marca"
+          }
+        }
+      }
+    },
+    "Follow manufacturer documentation, local codes and licensing rules for electrical, gas and refrigerant work.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sigue la documentación del fabricante, los códigos locales y las normas de licencia para trabajos con electricidad, gas y refrigerante."
+          }
+        }
+      }
+    },
+    "For you": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Para ti"
+          }
+        }
+      }
+    },
+    "Found on the label": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Encontrado en la placa"
+          }
+        }
+      }
+    },
+    "From someone you follow": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "De alguien que sigues"
+          }
+        }
+      }
+    },
+    "Gas": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Gas"
+          }
+        }
+      }
+    },
+    "HVAC": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Climatización"
+          }
+        }
+      }
+    },
+    "Harassment": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Acoso"
+          }
+        }
+      }
+    },
+    "Heat": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Calor"
+          }
+        }
+      }
+    },
+    "Home": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inicio"
+          }
+        }
+      }
+    },
+    "How did the repair go?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Cómo salió la reparación?"
+          }
+        }
+      }
+    },
+    "I agree": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Acepto"
+          }
+        }
+      }
+    },
+    "I understand": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Entiendo"
+          }
+        }
+      }
+    },
+    "In progress": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "En curso"
+          }
+        }
+      }
+    },
+    "In your trade": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "En tu oficio"
+          }
+        }
+      }
+    },
+    "Inaccurate": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inexacto"
+          }
+        }
+      }
+    },
+    "Includes what did not work": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incluye lo que no funcionó"
+          }
+        }
+      }
+    },
+    "Industrial maintenance": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mantenimiento industrial"
+          }
+        }
+      }
+    },
+    "It may have been removed, or you may no longer have access.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Puede que se haya eliminado o que ya no tengas acceso."
+          }
+        }
+      }
+    },
+    "Journeyman": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Oficial"
+          }
+        }
+      }
+    },
+    "Keep": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conservar"
+          }
+        }
+      }
+    },
+    "Labels are read on this phone. The photo is not kept.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Las placas se leen en este teléfono. La foto no se conserva."
+          }
+        }
+      }
+    },
+    "Languages you work in": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Idiomas en los que trabajas"
+          }
+        }
+      }
+    },
+    "Last success": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Último éxito"
+          }
+        }
+      }
+    },
+    "Last sync": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Última sincronización"
+          }
+        }
+      }
+    },
+    "Leave out customer details. Your report works offline and is sent later.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No incluyas datos de clientes. Tu informe funciona sin conexión y se envía después."
+          }
+        }
+      }
+    },
+    "Location details are removed. Check that no address, name or serial number is visible.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Se quitan los datos de ubicación. Comprueba que no se vea ninguna dirección, nombre ni número de serie."
+          }
+        }
+      }
+    },
+    "Mark as complete": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Marcar como completada"
+          }
+        }
+      }
+    },
+    "Mark step done": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Marcar paso como hecho"
+          }
+        }
+      }
+    },
+    "Master technician": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Maestro técnico"
+          }
+        }
+      }
+    },
+    "Matched: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Coincide: %@"
+          }
+        }
+      }
+    },
+    "Measurements": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Medidas"
+          }
+        }
+      }
+    },
+    "Metric": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Métrico"
+          }
+        }
+      }
+    },
+    "Mine": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La mía"
+          }
+        }
+      }
+    },
+    "Misleading symptom": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Síntoma engañoso"
+          }
+        }
+      }
+    },
+    "Model": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Modelo"
+          }
+        }
+      }
+    },
+    "Model number": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Número de modelo"
+          }
+        }
+      }
+    },
+    "Model you worked on": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Modelo en el que trabajaste"
+          }
+        }
+      }
+    },
+    "Models tested": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Modelos probados"
+          }
+        }
+      }
+    },
+    "Months with a contribution: %lld of %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Meses con una contribución: %lld de %lld"
+          }
+        }
+      }
+    },
+    "More": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Más"
+          }
+        }
+      }
+    },
+    "More trades are planned. Skill level helps us choose what to show. It does not make you an expert to others.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Habrá más oficios. El nivel nos ayuda a elegir qué mostrarte. No te convierte en experto ante los demás."
+          }
+        }
+      }
+    },
+    "Most confirmed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Más confirmadas"
+          }
+        }
+      }
+    },
+    "Moving parts": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Piezas móviles"
+          }
+        }
+      }
+    },
+    "My cards": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mis tarjetas"
+          }
+        }
+      }
+    },
+    "Name shown to others": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nombre visible para los demás"
+          }
+        }
+      }
+    },
+    "Needs more information": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Falta información"
+          }
+        }
+      }
+    },
+    "Never post customer names, addresses, phone numbers or serial numbers.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nunca publiques nombres, direcciones, teléfonos ni números de serie de clientes."
+          }
+        }
+      }
+    },
+    "New card": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nueva tarjeta"
+          }
+        }
+      }
+    },
+    "Newest": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Más recientes"
+          }
+        }
+      }
+    },
+    "No cards for this model yet.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aún no hay tarjetas para este modelo."
+          }
+        }
+      }
+    },
+    "No cards here yet": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aún no hay tarjetas aquí"
+          }
+        }
+      }
+    },
+    "No equipment yet": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aún no hay equipos"
+          }
+        }
+      }
+    },
+    "No independent technician has reported a result on this version.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ningún técnico independiente ha informado un resultado sobre esta versión."
+          }
+        }
+      }
+    },
+    "No matching cards": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No hay tarjetas que coincidan"
+          }
+        }
+      }
+    },
+    "No model number was found. Type it below.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se encontró un número de modelo. Escríbelo abajo."
+          }
+        }
+      }
+    },
+    "Not confirmed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sin confirmar"
+          }
+        }
+      }
+    },
+    "Not confirmed yet": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aún sin confirmar"
+          }
+        }
+      }
+    },
+    "Not quoted because of an open safety report: %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No citadas por un informe de seguridad abierto: %lld"
+          }
+        }
+      }
+    },
+    "Not reviewed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sin revisar"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aceptar"
+          }
+        }
+      }
+    },
+    "Offline. Showing downloaded cards.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sin conexión. Se muestran las tarjetas descargadas."
+          }
+        }
+      }
+    },
+    "One per line.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Uno por línea."
+          }
+        }
+      }
+    },
+    "One per line. Add a part number after a | sign.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Una por línea. Agrega el número de pieza después del signo |."
+          }
+        }
+      }
+    },
+    "Only moderators see your name and this text. Unsafe instructions are flagged on the card right away.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Solo los moderadores ven tu nombre y este texto. Las instrucciones inseguras se marcan en la tarjeta de inmediato."
+          }
+        }
+      }
+    },
+    "Only the author can publish this card.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Solo el autor puede publicar esta tarjeta."
+          }
+        }
+      }
+    },
+    "Only you can see this draft.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Solo tú puedes ver este borrador."
+          }
+        }
+      }
+    },
+    "Only you can see this equipment. It is not shared or searchable.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Solo tú puedes ver este equipo. No se comparte ni aparece en búsquedas."
+          }
+        }
+      }
+    },
+    "Open source": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Abrir fuente"
+          }
+        }
+      }
+    },
+    "Or use your email": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "O usa tu correo electrónico"
+          }
+        }
+      }
+    },
+    "Owner": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Propietario"
+          }
+        }
+      }
+    },
+    "Paid plans": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Planes de pago"
+          }
+        }
+      }
+    },
+    "Paid plans are not available yet.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Los planes de pago aún no están disponibles."
+          }
+        }
+      }
+    },
+    "Part": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pieza"
+          }
+        }
+      }
+    },
+    "Parts": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Piezas"
+          }
+        }
+      }
+    },
+    "Photo added": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Foto agregada"
+          }
+        }
+      }
+    },
+    "Photo without a description": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Foto sin descripción"
+          }
+        }
+      }
+    },
+    "Photos": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Fotos"
+          }
+        }
+      }
+    },
+    "Photos and recordings": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Fotos y grabaciones"
+          }
+        }
+      }
+    },
+    "Plan": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Plan"
+          }
+        }
+      }
+    },
+    "Playbooks": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Guías"
+          }
+        }
+      }
+    },
+    "Point at the label": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Apunta a la placa"
+          }
+        }
+      }
+    },
+    "Post": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Enviar"
+          }
+        }
+      }
+    },
+    "Prepare a copy of my data": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Preparar una copia de mis datos"
+          }
+        }
+      }
+    },
+    "Privacy and content": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Privacidad y contenido"
+          }
+        }
+      }
+    },
+    "Privacy and data": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Privacidad y datos"
+          }
+        }
+      }
+    },
+    "Private team content stays out of public search and AI answers.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "El contenido privado del equipo no aparece en la búsqueda pública ni en respuestas de IA."
+          }
+        }
+      }
+    },
+    "Private team only": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Solo equipo privado"
+          }
+        }
+      }
+    },
+    "Problem": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Problema"
+          }
+        }
+      }
+    },
+    "Procedure": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Procedimiento"
+          }
+        }
+      }
+    },
+    "Profile": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Perfil"
+          }
+        }
+      }
+    },
+    "Public community": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Comunidad pública"
+          }
+        }
+      }
+    },
+    "Publish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Publicar"
+          }
+        }
+      }
+    },
+    "Published": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Publicada"
+          }
+        }
+      }
+    },
+    "Qualifications checked by a reviewer: %lld of %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Calificaciones verificadas por un revisor: %lld de %lld"
+          }
+        }
+      }
+    },
+    "Question": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pregunta"
+          }
+        }
+      }
+    },
+    "Questions from your trade": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Preguntas de tu oficio"
+          }
+        }
+      }
+    },
+    "Range": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Estufa"
+          }
+        }
+      }
+    },
+    "Read a label photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Leer una foto de la placa"
+          }
+        }
+      }
+    },
+    "Reading cards, safety warnings, field reports, unsafe-content reports, export and deletion.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Leer tarjetas, advertencias de seguridad, informes de campo, informes de contenido inseguro, exportación y eliminación."
+          }
+        }
+      }
+    },
+    "Reason": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Motivo"
+          }
+        }
+      }
+    },
+    "Record a voice note": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Grabar una nota de voz"
+          }
+        }
+      }
+    },
+    "Recording did not start. Try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La grabación no comenzó. Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Refrigerant": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Refrigerante"
+          }
+        }
+      }
+    },
+    "Refrigerator": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Refrigerador"
+          }
+        }
+      }
+    },
+    "Regional notes": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Notas regionales"
+          }
+        }
+      }
+    },
+    "Regional rules": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Normas regionales"
+          }
+        }
+      }
+    },
+    "Related cards": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tarjetas relacionadas"
+          }
+        }
+      }
+    },
+    "Remind me to report back": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Recuérdame informar el resultado"
+          }
+        }
+      }
+    },
+    "Reminder set": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Recordatorio programado"
+          }
+        }
+      }
+    },
+    "Remove it from this phone": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Quitarlo de este teléfono"
+          }
+        }
+      }
+    },
+    "Remove the email address before sharing publicly.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Quita el correo electrónico antes de compartir públicamente."
+          }
+        }
+      }
+    },
+    "Remove the phone number before sharing publicly.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Quita el número de teléfono antes de compartir públicamente."
+          }
+        }
+      }
+    },
+    "Remove the serial number before sharing publicly.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Quita el número de serie antes de compartir públicamente."
+          }
+        }
+      }
+    },
+    "Remove the street address before sharing publicly.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Quita la dirección antes de compartir públicamente."
+          }
+        }
+      }
+    },
+    "Removed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Eliminada"
+          }
+        }
+      }
+    },
+    "Repair history": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Historial de reparaciones"
+          }
+        }
+      }
+    },
+    "Report a problem": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Informar un problema"
+          }
+        }
+      }
+    },
+    "Report how it went": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Informar cómo salió"
+          }
+        }
+      }
+    },
+    "Reported as not working": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Informado como no funcional"
+          }
+        }
+      }
+    },
+    "Reports on earlier versions, not counted here: %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Informes sobre versiones anteriores, no contados aquí: %lld"
+          }
+        }
+      }
+    },
+    "Reputation": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reputación"
+          }
+        }
+      }
+    },
+    "Restaurant equipment": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Equipos de restaurante"
+          }
+        }
+      }
+    },
+    "Restore purchases": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Restaurar compras"
+          }
+        }
+      }
+    },
+    "Rules and documents": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Normas y documentos"
+          }
+        }
+      }
+    },
+    "Safety": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Seguridad"
+          }
+        }
+      }
+    },
+    "Safety and privacy": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Seguridad y privacidad"
+          }
+        }
+      }
+    },
+    "Safety checks": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Verificaciones de seguridad"
+          }
+        }
+      }
+    },
+    "Safety concern reported": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Problema de seguridad informado"
+          }
+        }
+      }
+    },
+    "Safety warnings": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Advertencias de seguridad"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Guardar"
+          }
+        }
+      }
+    },
+    "Save in": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Guardar en"
+          }
+        }
+      }
+    },
+    "Save my choices": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Guardar mis elecciones"
+          }
+        }
+      }
+    },
+    "Save report": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Guardar informe"
+          }
+        }
+      }
+    },
+    "Saved as a draft that only you can see until you publish it.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Se guarda como borrador que solo tú ves hasta que lo publiques."
+          }
+        }
+      }
+    },
+    "Saved as a private draft: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Guardado como borrador privado: %@"
+          }
+        }
+      }
+    },
+    "Saved on this phone. Senior approval arrives with team accounts.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Guardado en este teléfono. La aprobación sénior llegará con las cuentas de equipo."
+          }
+        }
+      }
+    },
+    "Saved on this phone. Waiting to send: %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Guardado en este teléfono. Pendientes de enviar: %lld"
+          }
+        }
+      }
+    },
+    "Say or type what happened on the job. Start with what fooled you.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Di o escribe lo que pasó en el trabajo. Empieza por lo que te engañó."
+          }
+        }
+      }
+    },
+    "Scan a machine label": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Escanear la placa de una máquina"
+          }
+        }
+      }
+    },
+    "Scan a rating plate to keep its history and see related cards.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Escanea una placa de datos para guardar su historial y ver tarjetas relacionadas."
+          }
+        }
+      }
+    },
+    "Scan the label": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Escanear la placa"
+          }
+        }
+      }
+    },
+    "Search": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Buscar"
+          }
+        }
+      }
+    },
+    "Search in": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Buscar en"
+          }
+        }
+      }
+    },
+    "Search what technicians learned": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Busca lo que aprendieron los técnicos"
+          }
+        }
+      }
+    },
+    "See what fixed it, who confirmed it, and what wasted their time.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mira qué lo arregló, quién lo confirmó y qué les hizo perder tiempo."
+          }
+        }
+      }
+    },
+    "Send for senior approval": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Enviar para aprobación sénior"
+          }
+        }
+      }
+    },
+    "Send me a code": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Envíame un código"
+          }
+        }
+      }
+    },
+    "Send report": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Enviar informe"
+          }
+        }
+      }
+    },
+    "Senior technician": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Técnico sénior"
+          }
+        }
+      }
+    },
+    "Separate with commas": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Separa con comas"
+          }
+        }
+      }
+    },
+    "Serial": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Serie"
+          }
+        }
+      }
+    },
+    "Serial number (optional)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Número de serie (opcional)"
+          }
+        }
+      }
+    },
+    "Share only photos and text you have the right to share. Report anything unsafe.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Comparte solo fotos y texto que tengas derecho a compartir. Informa todo lo que sea inseguro."
+          }
+        }
+      }
+    },
+    "Share your export": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Compartir tu copia"
+          }
+        }
+      }
+    },
+    "Showing results for %@ instead of %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mostrando resultados de %@ en lugar de %@"
+          }
+        }
+      }
+    },
+    "Shows private information": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Muestra información privada"
+          }
+        }
+      }
+    },
+    "Sign out": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Cerrar sesión"
+          }
+        }
+      }
+    },
+    "Sign out?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Cerrar sesión?"
+          }
+        }
+      }
+    },
+    "Sign-in did not finish. Check your connection and try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se completó el inicio de sesión. Revisa tu conexión e inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Signing out removes downloaded cards, equipment, photos and recordings from this phone.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Al cerrar sesión se quitan de este teléfono las tarjetas descargadas, los equipos, las fotos y las grabaciones."
+          }
+        }
+      }
+    },
+    "Skill level": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nivel de experiencia"
+          }
+        }
+      }
+    },
+    "Solution": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Solución"
+          }
+        }
+      }
+    },
+    "Some of your work needs a decision. Open Profile.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Parte de tu trabajo necesita una decisión. Abre Perfil."
+          }
+        }
+      }
+    },
+    "Someone else changed the same parts of this card. Both versions are saved until you choose.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Otra persona cambió las mismas partes de esta tarjeta. Ambas versiones se guardan hasta que elijas."
+          }
+        }
+      }
+    },
+    "Source: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Fuente: %@"
+          }
+        }
+      }
+    },
+    "Spaces": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Espacios"
+          }
+        }
+      }
+    },
+    "Spam": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spam"
+          }
+        }
+      }
+    },
+    "Spanish": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Español"
+          }
+        }
+      }
+    },
+    "Steady contributor": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Colaborador constante"
+          }
+        }
+      }
+    },
+    "Steps": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pasos"
+          }
+        }
+      }
+    },
+    "Stop recording": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Detener grabación"
+          }
+        }
+      }
+    },
+    "Storage is unavailable": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "El almacenamiento no está disponible"
+          }
+        }
+      }
+    },
+    "Symptom": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Síntoma"
+          }
+        }
+      }
+    },
+    "Symptoms": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Síntomas"
+          }
+        }
+      }
+    },
+    "Sync": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sincronización"
+          }
+        }
+      }
+    },
+    "Sync now": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sincronizar ahora"
+          }
+        }
+      }
+    },
+    "Tag": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Etiqueta"
+          }
+        }
+      }
+    },
+    "Tags": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Etiquetas"
+          }
+        }
+      }
+    },
+    "Take a photo": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tomar una foto"
+          }
+        }
+      }
+    },
+    "Technician": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Técnico"
+          }
+        }
+      }
+    },
+    "Technicians disagree": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Los técnicos no coinciden"
+          }
+        }
+      }
+    },
+    "That action is not available.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Esa acción no está disponible."
+          }
+        }
+      }
+    },
+    "That code is not right. Check it and try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ese código no es correcto. Revísalo e inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "That did not finish. Nothing was deleted. Try again when you are online.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se completó. No se eliminó nada. Inténtalo de nuevo cuando tengas conexión."
+          }
+        }
+      }
+    },
+    "That did not save. Try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se guardó. Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "The author also reported success. That is not counted as independent.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "El autor también informó éxito. Eso no cuenta como independiente."
+          }
+        }
+      }
+    },
+    "The card could not be saved. Try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se pudo guardar la tarjeta. Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "The equipment could not be saved. Try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se pudo guardar el equipo. Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "The problem": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "El problema"
+          }
+        }
+      }
+    },
+    "The purchase did not finish. Check your App Store purchase history before trying again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La compra no terminó. Revisa tu historial de compras de App Store antes de intentarlo de nuevo."
+          }
+        }
+      }
+    },
+    "The recording could not be saved.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se pudo guardar la grabación."
+          }
+        }
+      }
+    },
+    "The server did not accept one of your changes.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "El servidor no aceptó uno de tus cambios."
+          }
+        }
+      }
+    },
+    "Their version": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Su versión"
+          }
+        }
+      }
+    },
+    "Theirs": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La suya"
+          }
+        }
+      }
+    },
+    "There is not enough evidence to answer this. Check the manufacturer's documentation or ask the community.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No hay evidencia suficiente para responder esto. Consulta la documentación del fabricante o pregunta a la comunidad."
+          }
+        }
+      }
+    },
+    "This cannot be undone. Export your data first if you want to keep it.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Esto no se puede deshacer. Exporta tus datos primero si quieres conservarlos."
+          }
+        }
+      }
+    },
+    "This card is not available": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Esta tarjeta no está disponible"
+          }
+        }
+      }
+    },
+    "This card mentions electrical, gas or refrigerant work. Add a warning before publishing.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Esta tarjeta menciona trabajo con electricidad, gas o refrigerante. Agrega una advertencia antes de publicar."
+          }
+        }
+      }
+    },
+    "This does not have to be your legal name.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No tiene que ser tu nombre legal."
+          }
+        }
+      }
+    },
+    "This mentions electrical work. Add an electrical warning.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Esto menciona trabajo eléctrico. Agrega una advertencia eléctrica."
+          }
+        }
+      }
+    },
+    "This mentions gas work. Add a gas warning.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Esto menciona trabajo con gas. Agrega una advertencia de gas."
+          }
+        }
+      }
+    },
+    "This mentions refrigerant. Add a refrigerant warning.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Esto menciona refrigerante. Agrega una advertencia de refrigerante."
+          }
+        }
+      }
+    },
+    "This puts a safety warning on the card until an expert reviews it.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Esto pone una advertencia de seguridad en la tarjeta hasta que un experto la revise."
+          }
+        }
+      }
+    },
+    "This step needs a photo.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Este paso necesita una foto."
+          }
+        }
+      }
+    },
+    "Title": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Título"
+          }
+        }
+      }
+    },
+    "Tool": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Herramienta"
+          }
+        }
+      }
+    },
+    "Tools": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Herramientas"
+          }
+        }
+      }
+    },
+    "Trade": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Oficio"
+          }
+        }
+      }
+    },
+    "TradeMemory": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "TradeMemory"
+          }
+        }
+      }
+    },
+    "TradeMemory shows no advertisements and does not sell private team knowledge.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "TradeMemory no muestra anuncios ni vende el conocimiento privado de los equipos."
+          }
+        }
+      }
+    },
+    "Transcribing on this phone": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Transcribiendo en este teléfono"
+          }
+        }
+      }
+    },
+    "Tried and failed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Se intentó y falló"
+          }
+        }
+      }
+    },
+    "Trusted corrector": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Corrector de confianza"
+          }
+        }
+      }
+    },
+    "Try another filter, or capture a fix from your last job.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Prueba otro filtro o captura una solución de tu último trabajo."
+          }
+        }
+      }
+    },
+    "Turn into a card": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Convertir en tarjeta"
+          }
+        }
+      }
+    },
+    "Type": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tipo"
+          }
+        }
+      }
+    },
+    "US customary": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sistema de EE. UU."
+          }
+        }
+      }
+    },
+    "Unfollow author": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Dejar de seguir al autor"
+          }
+        }
+      }
+    },
+    "Unfollow brand": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Dejar de seguir la marca"
+          }
+        }
+      }
+    },
+    "Unresolved": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sin resolver"
+          }
+        }
+      }
+    },
+    "Unsafe instructions": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Instrucciones inseguras"
+          }
+        }
+      }
+    },
+    "Unsafe or inaccurate": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inseguro o inexacto"
+          }
+        }
+      }
+    },
+    "Use a different email": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Usar otro correo electrónico"
+          }
+        }
+      }
+    },
+    "Use as model": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Usar como modelo"
+          }
+        }
+      }
+    },
+    "Use as serial": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Usar como serie"
+          }
+        }
+      }
+    },
+    "Verified qualification": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Calificación verificada"
+          }
+        }
+      }
+    },
+    "Version %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Versión %lld"
+          }
+        }
+      }
+    },
+    "Version history": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Historial de versiones"
+          }
+        }
+      }
+    },
+    "Viewer": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lector"
+          }
+        }
+      }
+    },
+    "Voice notes attached: %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Notas de voz adjuntas: %lld"
+          }
+        }
+      }
+    },
+    "Waiting for expert review": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "En espera de revisión de experto"
+          }
+        }
+      }
+    },
+    "Waiting for senior approval": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "En espera de aprobación sénior"
+          }
+        }
+      }
+    },
+    "Waiting to send": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pendiente de enviar"
+          }
+        }
+      }
+    },
+    "Warning": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Advertencia"
+          }
+        }
+      }
+    },
+    "Washer": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lavadora"
+          }
+        }
+      }
+    },
+    "Water": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agua"
+          }
+        }
+      }
+    },
+    "We ask for a country to show the right safety notes. We never ask for your precise location.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pedimos el país para mostrar las notas de seguridad correctas. Nunca pedimos tu ubicación exacta."
+          }
+        }
+      }
+    },
+    "What are you working on?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿En qué estás trabajando?"
+          }
+        }
+      }
+    },
+    "What changed?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Qué cambió?"
+          }
+        }
+      }
+    },
+    "What did not work": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lo que no funcionó"
+          }
+        }
+      }
+    },
+    "What did you do today?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Qué hiciste hoy?"
+          }
+        }
+      }
+    },
+    "What did you try?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Qué intentaste?"
+          }
+        }
+      }
+    },
+    "What do you work on most?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿En qué trabajas más?"
+          }
+        }
+      }
+    },
+    "What finally worked?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Qué funcionó al final?"
+          }
+        }
+      }
+    },
+    "What happened?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Qué pasó?"
+          }
+        }
+      }
+    },
+    "What have you already checked?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Qué has revisado ya?"
+          }
+        }
+      }
+    },
+    "What is the model number?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Cuál es el número de modelo?"
+          }
+        }
+      }
+    },
+    "What is wrong?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Qué está mal?"
+          }
+        }
+      }
+    },
+    "What should others avoid?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Qué deben evitar los demás?"
+          }
+        }
+      }
+    },
+    "What should others watch for?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿A qué deben prestar atención los demás?"
+          }
+        }
+      }
+    },
+    "What should others watch out for?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿A qué deben prestar atención los demás?"
+          }
+        }
+      }
+    },
+    "What symptom was misleading?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Qué síntoma te engañó?"
+          }
+        }
+      }
+    },
+    "What technicians wrote": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lo que escribieron los técnicos"
+          }
+        }
+      }
+    },
+    "What was different?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Qué fue diferente?"
+          }
+        }
+      }
+    },
+    "What was the problem?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Cuál era el problema?"
+          }
+        }
+      }
+    },
+    "What was wrong, what you tried, what worked": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Qué estaba mal, qué intentaste, qué funcionó"
+          }
+        }
+      }
+    },
+    "What was wrong?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Qué estaba mal?"
+          }
+        }
+      }
+    },
+    "What worked": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lo que funcionó"
+          }
+        }
+      }
+    },
+    "Where will you share?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Dónde vas a compartir?"
+          }
+        }
+      }
+    },
+    "Where you work": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Dónde trabajas"
+          }
+        }
+      }
+    },
+    "Which brand is it?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿De qué marca es?"
+          }
+        }
+      }
+    },
+    "Why did it fail?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Por qué falló?"
+          }
+        }
+      }
+    },
+    "Why did the first attempt fail?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¿Por qué falló el primer intento?"
+          }
+        }
+      }
+    },
+    "Why it failed": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Por qué falló"
+          }
+        }
+      }
+    },
+    "Worked exactly": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Funcionó exactamente"
+          }
+        }
+      }
+    },
+    "Worked with modification": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Funcionó con cambios"
+          }
+        }
+      }
+    },
+    "Works offline on the cards stored on this phone.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Funciona sin conexión con las tarjetas guardadas en este teléfono."
+          }
+        }
+      }
+    },
+    "You follow %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sigues %@"
+          }
+        }
+      }
+    },
+    "You will no longer see their cards, questions or comments.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ya no verás sus tarjetas, preguntas ni comentarios."
+          }
+        }
+      }
+    },
+    "Your account is suspended. You can read, but not post.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tu cuenta está suspendida. Puedes leer, pero no publicar."
+          }
+        }
+      }
+    },
+    "Your interest: %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tu interés: %@"
+          }
+        }
+      }
+    },
+    "Your name for it (optional)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tu nombre para el equipo (opcional)"
+          }
+        }
+      }
+    },
+    "Your note did not say": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tu nota no lo dijo"
+          }
+        }
+      }
+    },
+    "Your profile": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tu perfil"
+          }
+        }
+      }
+    },
+    "Your profile could not be saved. Try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se pudo guardar tu perfil. Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Your progress could not be saved. Try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se pudo guardar tu avance. Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Your question": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tu pregunta"
+          }
+        }
+      }
+    },
+    "Your question could not be saved. Try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se pudo guardar tu pregunta. Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Your report could not be saved. Try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No se pudo guardar tu informe. Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Your saved work has not been deleted. Restart your device and open the app again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tu trabajo guardado no se ha eliminado. Reinicia el dispositivo y abre la app de nuevo."
+          }
+        }
+      }
+    },
+    "Your sentences are sorted into fields on this phone. Nothing is added or rewritten.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tus frases se ordenan en campos en este teléfono. No se agrega ni se reescribe nada."
+          }
+        }
+      }
+    },
+    "Your trade": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tu oficio"
+          }
+        }
+      }
+    },
+    "Your version": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tu versión"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

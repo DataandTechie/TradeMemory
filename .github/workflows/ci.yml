@@ -1,0 +1,41 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    container: swift:6.4.4-noble
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift test --package-path Packages/TradeMemoryKit
+
+  app:
+    runs-on: xcode-27
+    timeout-minutes: 45
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test on an iPhone simulator
+        run: |
+          set -o pipefail
+          DEVICE=$(xcrun simctl list devices available --json | python3 -c '
+          import json, sys
+          phones = [d for runtime, devices in json.load(sys.stdin)["devices"].items()
+                    if "iOS" in runtime for d in devices if "iPhone" in d["name"]]
+          phones.sort(key=lambda d: "Pro Max" in d["name"])
+          print(phones[-1]["udid"])')
+          xcodebuild test -project TradeMemory.xcodeproj -scheme TradeMemory \
+            -destination "id=$DEVICE" -resultBundlePath Results.xcresult CODE_SIGNING_ALLOWED=NO
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-results-and-screenshots
+          path: Results.xcresult

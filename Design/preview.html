@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TradeMemory design preview</title>
+<meta name="claude:search" content="Design preview of the TradeMemory iPhone app for appliance repair technicians: home feed, repair card with evidence as tally marks, field report and night mode. A person picks a field report outcome and sees the evidence change. Deep teal with white panels and amber safety plates. Also known as an app mock-up.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Roboto+Mono:wght@500&display=swap">
+<style>
+:root{color-scheme:light dark;--page:light-dark(#fff,#0c1819);--text:light-dark(#10201f,#eef4f2);--soft:light-dark(#4b5d5a,#a9bab6);--line:light-dark(#c3ceca,#35494b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--text);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:75%;line-height:1.08;margin:0}
+.band{background:#0b4a56;color:#fff;padding:40px 0 56px}
+.wrap{max-width:1240px;margin:auto;padding:0 20px}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800;max-width:18ch}
+.band p{max-width:60ch;margin:14px 0 0}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px 24px;margin-top:36px}
+figure{margin:0;display:flex;flex-direction:column;align-items:center}
+figcaption{margin-top:14px;text-align:center;max-width:32ch}
+.phone{--ink:#10201f;--panel:#fff;--canvas:#e9eeeb;--rule:#c3ceca;--petrol:#0b5563;--ok:#1a6b3c;--bad:#a3301d;--mute:#53645f;--field:#0b4a56;
+ color-scheme:light;width:100%;max-width:330px;height:680px;border-radius:44px;border:9px solid #081112;background:var(--canvas);color:var(--ink);overflow:hidden;display:flex;flex-direction:column;font-size:14.5px;line-height:1.38;box-shadow:0 0 0 1px #ffffff30}
+.phone.night{--ink:#eef4f2;--panel:#172a2c;--canvas:#0c1819;--rule:#35494b;--petrol:#7ccad6;--ok:#7ed7a0;--bad:#ff9c88;--mute:#a9bab6;--field:#0b3f4a;color-scheme:dark}
+.scr{flex:1;overflow:auto;scrollbar-width:none}
+.top{background:var(--field);color:#fff;padding:12px 18px 20px}
+.bar{display:flex;justify-content:space-between;font-size:13px;font-weight:600;padding-bottom:14px}
+.top h3{font-size:27px;font-weight:700}
+.find{display:flex;align-items:center;gap:8px;width:100%;background:var(--panel);color:var(--ink);border-radius:6px;padding:13px;margin:14px 0 12px}
+.body{padding:14px 14px 20px;display:grid;gap:12px}
+.plate{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px}
+.plate h4{font-stretch:75%;font-size:20px;line-height:1.12;margin:2px 0 8px}
+.mute{color:var(--mute);font-size:13px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tag{display:inline-flex;align-items:center;gap:6px;font:500 13px 'Roboto Mono',monospace;background:var(--canvas);padding:4px 9px 4px 11px;clip-path:polygon(8px 0,100% 0,100% 100%,8px 100%,0 calc(100% - 8px),0 8px);margin-right:5px}
+.top .tag{background:#ffffff29}
+.tag:before{content:"";width:7px;height:7px;border:1.5px solid;border-radius:50%}
+.st{font-weight:600}.ok{color:var(--ok)}.bad{color:var(--bad)}
+.warn{background:#ffc02e;color:#1c1400;border-radius:6px;padding:13px;display:grid;grid-template-columns:22px 1fr;gap:9px}
+.warn svg{margin-top:1px}
+.fact{display:flex;justify-content:space-between;gap:10px;margin-top:7px}.fact span:first-child{color:var(--mute)}
+hr{border:0;border-top:1px solid var(--rule);margin:11px 0}
+.chips{display:flex;gap:7px;overflow:hidden}.chips span{flex:none;background:var(--panel);border-radius:6px;padding:9px 12px;white-space:nowrap}.chips .on{background:var(--petrol);color:var(--panel);font-weight:600}
+.cta{padding:12px 14px 18px;background:var(--panel);border-top:1px solid var(--rule)}
+.btn,.cta b{display:block;width:100%;text-align:center;background:var(--petrol);color:var(--panel);border-radius:6px;padding:14px;font-weight:600}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);background:var(--panel);border-top:1px solid var(--rule);padding:9px 4px 16px;font-size:11.5px;text-align:center;color:var(--mute)}.tabs svg{display:block;margin:0 auto 2px}.tabs .on{color:var(--petrol);font-weight:600}
+.opt{display:flex;align-items:center;gap:10px;width:100%;min-height:46px;background:none;border:0;border-bottom:1px solid var(--rule);color:var(--ink);font:inherit;text-align:left;padding:8px 2px;cursor:pointer}.opt:last-child{border:0}
+.opt[aria-pressed=true]{font-weight:700;color:var(--petrol)}.opt i{width:18px;height:18px;border:2px solid currentColor;border-radius:50%;flex:none}.opt[aria-pressed=true] i{background:currentColor;box-shadow:inset 0 0 0 3px var(--panel)}
+.opt:focus-visible{outline:3px solid var(--petrol);outline-offset:-3px}
+.tally path{fill:none;stroke-width:3.4;stroke-linecap:round}
+.tally .new{stroke-dasharray:30;animation:draw .35s ease-out}@keyframes draw{from{stroke-dashoffset:30}}
+@media(prefers-reduced-motion:reduce){.tally .new{animation:none}}
+.notes{padding-block:52px 60px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:32px}
+.notes h2{font-size:25px;font-weight:700;margin-bottom:8px}.notes p{margin:0;color:var(--soft)}
+.sw{display:flex;height:52px;margin-bottom:14px;border:1px solid var(--line)}.sw i{flex:1}
+.demo{height:52px;margin-bottom:14px;display:flex;align-items:center;--ok:light-dark(#1a6b3c,#7ed7a0);--bad:light-dark(#a3301d,#ff9c88);--canvas:light-dark(#e9eeeb,#172a2c)}
+</style></head><body>
+<div class="band"><div class="wrap">
+<h1>Every stroke is a technician who tried it</h1>
+<p>TradeMemory shows evidence the way a job sheet does. In the third phone, pick an outcome and watch the count change. This is a drawn preview with sample data, not screenshots of the running app.</p>
+<div class="phones" id="phones"></div></div></div>
+<div class="wrap notes">
+<div><div class="demo" id="d1"></div><h2>Evidence is countable</h2><p>Green strokes worked and red strokes did not. The number is always written beside them, so nothing relies on color alone.</p></div>
+<div><div class="demo"><span class="tag">SDW-4200</span><span class="tag">E21</span></div><h2>Codes look like machine tags</h2><p>Model numbers and error codes sit on tags with a punched hole, so the eye finds them first.</p></div>
+<div><div class="sw"><i style="background:#0b4a56"></i><i style="background:#e9eeeb"></i><i style="background:#fff"></i><i style="background:#1a6b3c"></i><i style="background:#a3301d"></i><i style="background:#ffc02e"></i></div><h2>Amber means danger</h2><p>Safety plates are the only amber on any screen. They always come before the evidence and the steps.</p></div>
+</div>
+<script>{
+const T=(ok,bad,add)=>{const g=8.3,out=[];let x=3;const grp=(n,c,a)=>{for(let k=0;k<n;k++){const o=x+Math.floor(k/5)*g*4.2,p=k%5,d=p==4?`M${o-3} 21L${o+g*3.4} 6`:`M${o+p*g} 1V25`;out.push(`<path class="${a&&k==n-1?'new':''}" style="stroke:var(--${c})" d="${d}" transform="translate(0 2)"/>`)}x+=Math.floor(n/5)*g*4.2+(n%5)*g+(n?10:0)};grp(ok,'ok',add=='ok');grp(bad,'bad',add=='bad');return`<svg class="tally" width="${x+4}" height="30" aria-hidden="true">${out.join('')}</svg>`};
+const tag=t=>`<span class="tag">${t}</span>`,bar='<div class="bar"><span>9:41</span><span>Offline ready</span></div>';
+const ic={Home:'M3 11 12 4l9 7v9H3z',Search:'M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12M15 15l6 6',Capture:'M4 4h16v16H4zM12 8v8M8 12h8',Equipment:'M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M8 9v6M12 9v6M16 9v6',Profile:'M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8M4 21c1-5 15-5 16 0'};
+const svg=(d,s=20)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${d}"/></svg>`;
+const tabs=on=>`<div class="tabs">${Object.keys(ic).map(k=>`<span class="${k==on?'on':''}">${svg(ic[k])}${k}</span>`).join('')}</div>`;
+const card=(why,t,b,tags,st,cls,ok,bad)=>`<div class="plate"><div class="mute">${why}</div><h4>${t}</h4><div class="mute">${b} ${tags.map(tag).join('')}</div><div class="row" style="margin-top:9px"><span class="st ${cls}">${st}</span>${T(ok,bad)}</div></div>`;
+const warn=(h,t)=>`<div class="warn">${svg('M12 3 2 20h20zM12 10v4M12 17v.1',22)}<div><b>${h}</b><br>${t}</div></div>`;
+const phone=(inner,cap,c='')=>`<figure><div class="phone ${c}">${inner}</div><figcaption>${cap}</figcaption></figure>`;
+const home=`<div class="scr"><div class="top">${bar}<h3>What are you working on?</h3><div class="find">${svg(ic.Search,18)} Error code, model or symptom</div><b>Scan a machine label</b></div><div class="body"><div class="chips"><span class="on">For you</span><span>Newest</span><span>Most confirmed</span></div>${card('Confirmed recently','Dishwasher stops with water in the tub, code E21','Samplecraft',['SDW-4200','E21'],'Confirmed in the field','ok',3,0)}${card('Confirmed recently','Ice maker stops filling','Testora',['TR-26F'],'Technicians disagree','bad',1,1)}</div></div>${tabs('Home')}`;
+const detail=`<div class="scr"><div class="top">${bar}<h3>Electric dryer tumbles but gives no heat</h3><p style="margin:8px 0 12px">Drum turns normally and air is cool for the whole cycle.</p><b>Demovolt</b> ${tag('DV-730E')}</div><div class="body">${warn('Electrical','Disconnect power and verify it is off with a meter before opening any panel.')}<div class="plate"><span class="st ok">Confirmed in the field</span><div style="margin:8px 0 4px">${T(2,0)}</div><div class="fact"><span>Worked exactly</span><b>2</b></div><hr><div class="fact"><span>Models tested</span><span>DV-700E, DV-730E</span></div><div class="fact"><span>Expert review</span><span>Reviewed</span></div></div><div class="plate"><h4>What did not work</h4><b><span class="bad">✕</span> Replaced only the thermal fuse.</b><p class="mute" style="margin:8px 0 0">Why it failed</p>The new fuse opened within days because the vent was still blocked.</div></div></div><div class="cta"><b>Report how it went</b></div>`;
+const outs=[['Worked exactly','ok'],['Worked with modification','ok'],['Did not work','bad'],['Unsafe or inaccurate','unsafe'],['Needs more information','']];
+const report=`<div class="scr"><div class="top">${bar}<h3>Field report</h3><div style="margin-top:10px">Samplecraft ${tag('SWF-900')}${tag('F09')}</div></div><div class="body"><div class="plate" id="ev" aria-live="polite"></div><div class="plate" id="outs">${outs.map(([l],i)=>`<button class="opt" id="o${i}" aria-pressed="false"><i></i>${l}</button>`).join('')}</div><div class="mute">Saved on this phone, and sent when you are back online.</div></div></div>`;
+const night=`<div class="scr"><div class="top">${bar}<h3>Gas oven slow to heat, igniter glows but burner is late</h3><div style="margin-top:12px"><b>Demovolt</b> ${tag('DG-510')}</div></div><div class="body">${warn('Gas','Shut off the gas supply first. Gas work needs a qualified person and may need a license where you are.')}<div class="plate"><span class="st ok">Confirmed in the field</span><div style="margin:8px 0 4px">${T(2,0)}</div><div class="fact"><span>Worked exactly</span><b>2</b></div><hr><div class="fact"><span>Models tested</span><span>DG-500, DG-510</span></div></div><div class="plate"><h4>What did not work</h4><b><span class="bad">✕</span> Ruled out the igniter because it was glowing.</b></div></div></div>${tabs('Home')}`;
+document.getElementById('phones').innerHTML=phone(home,'Home starts with the machine in front of you')+phone(detail,'Warnings, then evidence, then failures, then steps')+phone(report,'Reporting back takes two taps')+phone(night,'Night mode for dark basements','night');
+document.getElementById('d1').innerHTML=T(7,2);
+const show=i=>{const k=i<0?'':outs[i][1],ok=1+(k=='ok'),bad=+(k=='bad');document.getElementById('ev').innerHTML=(k=='unsafe'?'<span class="st" style="background:#ffc02e;color:#1c1400;padding:5px 9px;border-radius:6px">Safety concern reported</span>':`<span class="st ${bad?'bad':'ok'}">${bad?'Technicians disagree':ok>1?'Confirmed in the field':'Confirmed by one technician'}</span>`)+`<div style="margin:9px 0 2px">${T(ok,bad,k)}</div><div class="fact"><span>Worked</span><b>${ok}</b></div><div class="fact"><span>Did not work</span><b>${bad+(k=='unsafe')}</b></div>`;outs.forEach((_,n)=>document.getElementById('o'+n).setAttribute('aria-pressed',n==i))};
+outs.forEach((_,i)=>document.getElementById('o'+i).addEventListener('click',()=>show(i)));show(-1);
+}</script></body></html>
